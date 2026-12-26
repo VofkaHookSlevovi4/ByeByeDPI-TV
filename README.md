@@ -1,2 +1,14 @@
-# ByeByeDPI-TV
-ByeByeDPI TV for Android TV and SberBox
+# ByeByeDPI TV
+
+[Скачать APK для Android TV 8+](https://github.com/VofkaHookSlevovi4/ByeByeDPI-TV/releases/latest/download/ByeByeDPI-TV.apk) · [Релизы и исходники](https://github.com/VofkaHookSlevovi4/ByeByeDPI-TV/releases/latest)
+
+Независимая оболочка с управлением с пульта для [ByeByeDPI](https://github.com/romanvht/ByeByeDPI). Root не требуется.
+
+1. Установите APK. На SberBox можно воспользоваться [загрузкой приложений](https://apps.sber.ru/my).
+2. Нажмите «Проверить YouTube» и выберите стратегию с галочкой. Тест проверяет доступность сайта и превью. Для оценки воспроизведения откройте ролик.
+3. Выберите VPN и подтвердите системный запрос. Если прошивка ограничивает VPN, можно включить прокси и указать в SmartTube SOCKS5 127.0.0.1, порт 1080.
+4. Для проверки новых версий выключите подключение в приложении и выберите «Обновления» → «Проверить обновления на GitHub». Установку нужно подтвердить.
+
+Проверено на TX5 Ultra в режиме прокси. Совместимость с конкретной прошивкой SberBox требует проверки.
+
+Оболочка распространяется по GPLv3. Полные исходники, инструкции по сборке и лицензии компонентов находятся в архиве ByeByeDPI-TV-source.zip в соответствующем релизе.
